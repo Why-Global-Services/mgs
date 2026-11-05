@@ -143,14 +143,14 @@ export function LifeAtSchool() {
                 <span className="line-mask-inner">Life at MGS</span>
               </span>
             </h2>
-            <div className="my-4 h-[2px] w-12 bg-[#c59139]" />
+            <div className="my-4 h-[2px] w-12 bg-[#9a1827]" />
             <p className="life-copy text-[15px] sm:text-[16px] leading-[1.7] text-[#2d4756]">
               A vibrant campus life with endless opportunities to explore, create and grow.
             </p>
             <div className="life-cta mt-7">
               <a
                 href="/events-and-gallery"
-                className="btn-editorial group inline-flex items-center gap-2 rounded-sm border border-[#c59139] bg-white px-5 py-2.5 text-[12px] font-bold uppercase tracking-wider text-[#072338] shadow-2xs hover:bg-[#c59139] hover:text-white transition-all duration-200"
+                className="btn-editorial group inline-flex items-center gap-2 rounded-sm border border-[#9a1827] bg-white px-5 py-2.5 text-[12px] font-bold uppercase tracking-wider text-[#072338] shadow-2xs hover:bg-[#9a1827] hover:text-white transition-all duration-200"
               >
                 <span>Events &amp; Gallery</span>
                 <span className="btn-arrow font-sans transition-transform duration-200 group-hover:translate-x-1">→</span>

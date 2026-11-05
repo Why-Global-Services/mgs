@@ -1,5 +1,5 @@
-﻿import { Footer } from "../../components/Footer";
-import { Navbar } from "../../components/Navbar";
+﻿// import { Footer } from "../../components/Footer";
+// import { Navbar } from "../../components/Navbar";
 import { schoolContact } from "../../content/contact";
 
 export const metadata = {
@@ -11,7 +11,7 @@ export const metadata = {
 export default function LocationMapPage() {
   return (
     <main className="min-h-screen overflow-x-hidden bg-raya-cream text-raya-ink">
-      <Navbar />
+      {/* <Navbar /> */}
 
       {/* ── Hero banner ───────────────────────────────────────── */}
       <section className="overflow-hidden bg-[radial-gradient(circle_at_80%_10%,rgba(255,183,3,0.3),transparent_30%),radial-gradient(circle_at_14%_28%,rgba(0,168,204,0.18),transparent_32%),linear-gradient(145deg,#fffaf0_0%,#dff7f3_55%,#f2fbff_100%)] px-5 pb-10 pt-[120px] sm:px-8 sm:pt-[134px] md:px-10 md:pb-14 md:pt-[146px] lg:px-10 lg:pb-16 lg:pt-[170px]">
@@ -77,7 +77,7 @@ export default function LocationMapPage() {
         </div>
       </section>
 
-      <Footer />
+      {/* <Footer /> */}
     </main>
   );
 }

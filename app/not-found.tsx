@@ -1,10 +1,10 @@
-import { Navbar } from "./components/Navbar";
-import { Footer } from "./components/Footer";
+// import { Navbar } from "./components/Navbar";
+// import { Footer } from "./components/Footer";
 
 export default function NotFound() {
   return (
     <main className="min-h-screen bg-white text-raya-ink flex flex-col justify-between">
-      <Navbar />
+      {/* <Navbar /> */}
       <div className="mx-auto max-w-xl px-6 py-32 text-center">
         <h1 className="font-serif text-6xl font-black text-[#073042]">404</h1>
         <h2 className="mt-4 text-2xl font-bold text-[#0a3d2e]">Page Not Found</h2>
@@ -20,7 +20,7 @@ export default function NotFound() {
           </a>
         </div>
       </div>
-      <Footer />
+      {/* <Footer /> */}
     </main>
   );
 }

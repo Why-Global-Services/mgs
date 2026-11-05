@@ -106,22 +106,22 @@ export const infoPages: Record<string, InfoPage> = {
       },
     ],
   },
-  "logo-interpretation": {
-    title: "Logo & Interpretation",
-    eyebrow: "Identity",
-    intro:
-      "The MGS logo carries the statement 'Knowledge is structured in consciousness' around the school identity.",
-    sections: [
-      {
-        heading: "Knowledge and consciousness",
-        body: [
-          "The tree at the centre represents rooted growth, wisdom, stability, and the nurturing of learners.",
-          "The red circular form expresses continuity, protection, and a complete learning environment.",
-          "The green MGS letters reflect growth, balance, and purposeful education.",
-        ],
-      },
-    ],
-  },
+"logo-interpretation": {
+  title: "Logo & Interpretation",
+  eyebrow: "Identity",
+  intro:
+    "The MGS logo carries the statement 'Knowledge is structured in consciousness' around the school identity.",
+  sections: [
+    {
+      heading: "Knowledge and consciousness",
+      body: [
+        "The tree at the centre represents rooted growth, wisdom, stability, and the nurturing of learners.",
+        "The red circular form expresses continuity, protection, and a complete learning environment.",
+        "The green MGS letters reflect growth, balance, and purposeful education.",
+      ],
+    },
+  ],
+},
   "early-years-programme": {
     title: "Early Years Programme",
     eyebrow: "Curriculum",
@@ -196,36 +196,36 @@ export const infoPages: Record<string, InfoPage> = {
       },
     ],
   },
-  cbse: {
-    title: "CBSE",
-    eyebrow: "Curriculum",
-    intro:
-      "The CBSE pathway is part of the planned curriculum structure for Maharishi Global School.",
-    sections: [
-      {
-        heading: "Structured academic foundation",
-        body: [
-          "The CBSE route supports strong subject foundations, systematic assessment, and readiness for Indian higher education pathways.",
-          "Detailed coordinator profiles and programme briefs can be added as the school finalizes the curriculum page.",
-        ],
-      },
-    ],
-  },
-  cambridge: {
-    title: "Cambridge Pathway",
-    eyebrow: "Curriculum",
-    intro:
-      "The Cambridge pathway includes Cambridge Primary, Cambridge Lower Secondary, IGCSE, and AS & A Levels.",
-    sections: [
-      {
-        heading: "Globally respected curriculum",
-        body: [
-          "Cambridge learning helps students develop global perspectives, critical thinking, communication, research, collaboration, and problem-solving skills.",
-          "It prepares students for top universities and global careers while remaining rooted in values and culture.",
-        ],
-      },
-    ],
-  },
+cbse: {
+  title: "CBSE",
+  eyebrow: "Curriculum",
+  intro:
+    "The CBSE pathway is part of the planned curriculum structure for Maharishi Global School.",
+  sections: [
+    {
+      heading: "Structured academic foundation",
+      body: [
+        "The CBSE route supports strong subject foundations, systematic assessment, and readiness for Indian higher education pathways.",
+        "Detailed coordinator profiles and programme briefs can be added as the school finalizes the curriculum page.",
+      ],
+    },
+  ],
+},
+cambridge: {
+  title: "Cambridge Pathway",
+  eyebrow: "Curriculum",
+  intro:
+    "The Cambridge pathway includes Cambridge Primary, Cambridge Lower Secondary, IGCSE, and AS & A Levels.",
+  sections: [
+    {
+      heading: "Globally respected curriculum",
+      body: [
+        "Cambridge learning helps students develop global perspectives, critical thinking, communication, research, collaboration, and problem-solving skills.",
+        "It prepares students for top universities and global careers while remaining rooted in values and culture.",
+      ],
+    },
+  ],
+},
   "admission-process": {
     title: "Admission Process",
     eyebrow: "Admissions",
@@ -249,21 +249,22 @@ export const infoPages: Record<string, InfoPage> = {
       },
     ],
   },
-  "book-campus-visit": {
-    title: "Book Campus Visit",
-    eyebrow: "Admissions",
-    intro:
-      "Families can request a campus visit to experience the learning environment, facilities, and programme pathways at MGS.",
-    sections: [
-      {
-        heading: "Visit request",
-        body: [
-          "Use the admissions inquiry form to share parent name, student details, grade, preferred curriculum, and contact information.",
-          "Select 'Book campus visit' as the preferred action so the admissions team can follow up.",
-        ],
-      },
-    ],
-  },
+"book-campus-visit": {
+  title: "Book Campus Visit",
+  eyebrow: "Admissions",
+  intro:
+    "We warmly invite families to visit Maharishi Global School and experience our vibrant learning environment. Explore our campus facilities, discover our educational programmes, and learn how we nurture every student's growth and potential.",
+  sections: [
+    {
+      heading: "Request a Campus Visit",
+      body: [
+        "Getting started is simple. Complete our admissions inquiry form with your parent and student details, preferred grade, curriculum choice, and contact information.",
+        'Under Preferred Action, select "Book campus visit" so our admissions team can get in touch with you to discuss your visit and guide you through the next steps.',
+        "We look forward to welcoming your family to MGS!",
+      ],
+    },
+  ],
+},
   "schedule-a-call": {
     title: "Schedule a Call",
     eyebrow: "Admissions",

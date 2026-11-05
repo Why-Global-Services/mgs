@@ -111,8 +111,8 @@ export function CommunitySplit() {
 
             <div className="community-cta mt-8">
               <a
-                href="/home/why-mgs"
-                className="btn-editorial group inline-flex items-center gap-2 rounded-sm border border-[#c59139] bg-white px-6 py-2.5 text-[12px] font-bold uppercase tracking-wider text-[#072338] shadow-2xs hover:bg-[#c59139] hover:text-white"
+                href="/#why-mgs"
+                className="btn-editorial group inline-flex items-center gap-2 rounded-sm border border-[#9a1827] bg-white px-6 py-2.5 text-[12px] font-bold uppercase tracking-wider text-[#072338] shadow-2xs hover:bg-[#9a1827] hover:text-white"
               >
                 <span>Why MGS</span>
                 <span className="btn-arrow font-sans">→</span>

@@ -15,7 +15,7 @@ const MAP_LINK =
 
 export function Footer() {
   return (
-    <footer className="relative overflow-hidden border-t-4 border-[#c59139] bg-gradient-to-br from-[#0b2f4a] via-[#072338] to-[#04141f] text-white" id="contact">
+    <footer className="relative overflow-hidden  bg-gradient-to-br from-[#0b2f4a] via-[#072339] to-[#04141f] text-white" id="contact">
       <div className="mx-auto max-w-[1400px] px-5 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
         <ScrollReveal>
           <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-[1.1fr_1px_1.3fr] lg:grid-cols-[1.1fr_1px_1.2fr_1.2fr] lg:gap-12">
@@ -132,7 +132,8 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Open Maharishi Global School location in Google Maps"
-              className="group relative block w-full overflow-hidden rounded-2xl border border-white/15 shadow-lg md:col-span-3 lg:col-span-1"
+              className="group relative block w-full scroll-mt-36 overflow-hidden rounded-2xl border border-white/15 shadow-lg md:col-span-3 lg:col-span-1"
+              id="location-map"
             >
               <img
                 alt="Maharishi Global School location map"
@@ -142,7 +143,7 @@ export function Footer() {
 
               {/* Dark gradient + label */}
               <div className="absolute inset-0 bg-gradient-to-t from-[#04141f]/80 via-transparent to-transparent" />
-              <span className="absolute bottom-3 left-3 flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-[12px] font-bold uppercase tracking-wider text-[#072338] shadow-md transition group-hover:bg-[#c59139] group-hover:text-white">
+              <span className="absolute bottom-3 left-3 flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-[12px] font-bold uppercase tracking-wider text-[#072338] shadow-md transition group-hover:bg-[#9a1827] group-hover:text-white">
                 <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
                 </svg>

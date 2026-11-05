@@ -85,12 +85,27 @@ img {
   }
 }
 
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .animate-float {
   animation: float-slow 5s ease-in-out infinite;
 }
 
 .animate-ken-burns {
   animation: ken-burns 8s ease-out forwards;
+}
+
+.animate-rise-in {
+  animation: rise-in 700ms ease-out both;
 }
 
 /* Scroll reveal helper classes */
@@ -186,3 +201,19 @@ img {
   }
 }
 
+
+@keyframes cursor-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.7) rotate(-8deg);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(-4deg);
+  }
+}
+
+.animate-cursor-pop {
+  animation: cursor-pop 0.25s ease-out both;
+}
