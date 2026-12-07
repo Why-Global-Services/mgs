@@ -1,5 +1,5 @@
 
-import type { WhatMakesUsDifferentPage as PageContent } from "../content/whatMakesUsDifferent";
+import type { WhatMakesUsDifferentPage as PageContent } from "@/app/content/whatMakesUsDifferent";
 import type { ComponentType } from "react";
 
 import AfterSchoolActivities from "./what-makes-us-different/AfterSchoolActivities";

@@ -3,8 +3,8 @@
 
 import { useEffect, useRef } from "react";
 import type { PointerEvent, TouchEvent } from "react";
-import { createCardFlow, useGSAPScope, gsap } from "../lib/motion";
-import { homepageImages } from "../lib/images";
+import { createCardFlow, useGSAPScope, gsap } from "@/lib/motion";
+import { homepageImages } from "@/lib/images";
 
 const cursorImages = [
   "/scratch/trail-01-stem.webp",

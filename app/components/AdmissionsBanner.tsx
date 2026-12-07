@@ -1,7 +1,7 @@
 "use client";
 
-import { useGSAPScope, gsap } from "../lib/motion";
-import { homepageImages } from "../lib/images";
+import { useGSAPScope, gsap } from "@/lib/motion";
+import { homepageImages } from "@/lib/images";
 
 export function AdmissionsBanner() {
   const sectionRef = useGSAPScope<HTMLElement>((ctx, isReduced) => {

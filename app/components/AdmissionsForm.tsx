@@ -109,7 +109,7 @@ export function AdmissionsForm() {
               </p>
 
               {/* Download Brochure and Call */}
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              {/* <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
                   className="group inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#9a1827]/30 bg-white px-6 text-[12px] font-bold uppercase tracking-wider text-[#9a1827] shadow-sm transition hover:border-[#9a1827] hover:bg-[#9a1827] hover:text-white"
                   download
@@ -126,9 +126,9 @@ export function AdmissionsForm() {
                   href="tel:+919994499850"
                   className="text-[13px] font-bold text-[#9a1827] hover:underline"
                 >
-                  Call +91 99944 99850
+                  Call +91 9994499851
                 </a>
-              </div>
+              </div> */}
 
               {/* Brochure QR Code */}
               {/* PMR Campus QR Code */}

@@ -1,7 +1,8 @@
 "use client";
 
 import { ScrollReveal } from "./ScrollReveal";
-import { homepageImages } from "../lib/images";
+import { homepageImages } from "@/app/lib/images"
+import { schoolContact } from "@/app/content/contact";
 
 /* ---------- MAP SETTINGS ---------- */
 // 1. Map image-ah public folder la vechi path inga podunga (example: /images/map-preview.png)
@@ -10,8 +11,7 @@ const MAP_IMAGE = "/images/home/schoolmap.jpg.png";
 
 // 2. Click panna open aagura Google Maps link.
 //    Exact location venum na Google Maps la "Share" -> "Copy link" panni inga paste pannunga.
-const MAP_LINK =
-  "https://www.google.com/maps/search/?api=1&query=Maharishi+Global+School+Ayanambakkam+Chennai+600095";
+const MAP_LINK = schoolContact.googleMapsUrl;
 
 export function Footer() {
   return (
@@ -76,8 +76,8 @@ export function Footer() {
                   </svg>
                 </div>
                 <p className="text-[14px] leading-relaxed text-white/90 sm:text-[15px]">
-                  Maharishi Global School, Aishwarya Nagar, <br />
-                  Ayanambakkam, Chennai 600 095.
+                  Maharishi Global School,{" "}
+                  {schoolContact.addressLines.join(" ")}
                 </p>
               </div>
 
@@ -114,12 +114,12 @@ export function Footer() {
                   </svg>
                 </div>
                 <div className="space-y-0.5 text-[15px] font-bold tracking-wider text-white sm:text-[16px]">
-                  <a href="tel:+919994499850" className="block transition hover:text-[#c59139]">
+                  {/* <a href="tel:+919994499850" className="block transition hover:text-[#c59139]">
                     99944 99850
-                  </a>
+                  </a> */}
                   <a href="tel:+919994499851" className="block transition hover:text-[#c59139]">
                     99944 99851
-                  </a>
+                  </a>  
                 </div>
               </div>
             </div>

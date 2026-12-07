@@ -1,7 +1,7 @@
 "use client";
 
-import { createCardFlow, useGSAPScope, gsap } from "../lib/motion";
-import { homepageImages } from "../lib/images";
+import { createCardFlow, useGSAPScope, gsap } from "@/lib/motion";
+import { homepageImages } from "@/lib/images";
 
 export function CommunitySplit() {
   const sectionRef = useGSAPScope<HTMLElement>((ctx, isReduced) => {

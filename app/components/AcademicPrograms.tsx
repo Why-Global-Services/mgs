@@ -1,6 +1,6 @@
 "use client";
 
-import { useGSAPScope, gsap } from "../lib/motion";
+import { useGSAPScope, gsap } from "@/lib/motion";
 
 function GoldFlourish() {
   return (

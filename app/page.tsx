@@ -1,47 +1,33 @@
-
 import { HeroSlider } from "./components/HeroSlider";
 import { ValueHighlights } from "./components/ValueHighlights";
-import { BriefAboutMGS } from "./components/BriefAboutMGS";
+import BriefAboutMGS from "./components/Homenavbar/BriefAboutMGS";
 import { DiscoverSplit } from "./components/DiscoverSplit";
 import { AcademicPrograms } from "./components/AcademicPrograms";
 import { CommunitySplit } from "./components/CommunitySplit";
-import { WhyMGS } from "./components/WhyMGS";
+import WhyMGS from "./components/Homenavbar/WhyMGS";
 import { FourFeatureStrip } from "./components/FourFeatureStrip";
 import { LifeAtSchool } from "./components/LifeAtSchool";
 import { AdmissionsBanner } from "./components/AdmissionsBanner";
 import { AdmissionsForm } from "./components/AdmissionsForm";
+import { navigation } from "./content/navigation";
+
+const homePage = navigation.find((item) => item.path === "/")?.children ?? [];
+const briefAboutSections =
+  homePage.find((item) => item.path === "/home/brief-about-mgs")?.sections ?? [];
+const whyMgsSections = homePage.find((item) => item.path === "/home/why-mgs")?.sections ?? [];
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-raya-ink">
-      {/* 1. Large Hero Section */}
       <HeroSlider />
-
-      {/* 2. Four Key Value / Highlight Items */}
       <ValueHighlights />
-
-      {/* Brief introduction to MGS */}
-      <BriefAboutMGS />
-
-      {/* Discover / Introduction Split Section */}
+      {/* <BriefAboutMGS sections={briefAboutSections} /> */}
       <DiscoverSplit />
-
-      {/* IB & Cambridge Programmes Section */}
       <AcademicPrograms />
-
-      {/* Community / School Experience Section */}
       <CommunitySplit />
-
-      {/* Why families may choose MGS */}
-      <WhyMGS />
-
-      {/* Four Feature / Value Strip */}
+      {/* <WhyMGS sections={whyMgsSections} /> */}
       <FourFeatureStrip />
-
-      {/* Life at MGS Section */}
       <LifeAtSchool />
-
-      {/* Admissions CTA and Inquiry Form */}
       <AdmissionsBanner />
       <AdmissionsForm />
     </main>

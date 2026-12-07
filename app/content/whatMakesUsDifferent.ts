@@ -1,4 +1,4 @@
-import { zipAsset } from "../components/data";
+import { zipAsset } from "@/app/components/data";
 
 export type FeatureCard = {
   title: string;

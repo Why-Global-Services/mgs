@@ -1,7 +1,7 @@
 // "use client";
 
-// import { useGSAPScope, gsap } from "../lib/motion";
-// import { homepageImages } from "../lib/images";
+// import { useGSAPScope, gsap } from "@/lib/motion";
+// import { homepageImages } from "@/lib/images";
 
 // export function HeroSlider() {
 //   const containerRef = useGSAPScope<HTMLElement>((ctx, isReduced) => {
@@ -195,6 +195,7 @@
 // }
 
 
+
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -203,7 +204,6 @@ export function HeroSlider() {
   const [showText, setShowText] = useState(false);
   const sectionRef = useRef<HTMLElement | null>(null);
 
-  // Replay animation whenever hero enters the screen
   useEffect(() => {
     const section = sectionRef.current;
 
@@ -228,47 +228,71 @@ export function HeroSlider() {
       ref={sectionRef}
       className="relative w-full overflow-hidden"
     >
-      {/* Existing Hero Image - No Changes */}
+      {/* Hero Background Image */}
       <img
-        src="/images/hero/mgs.png"
+        src="/images/hero/school_banner.png"
         alt="Maharishi Global School"
         className="block h-auto w-full object-cover"
         loading="eager"
       />
 
-      {/* Responsive MGS and PMR Campus Branding */}
+      {/* School Logo - Arch Position */}
       <div
-        className="
-          pointer-events-none absolute z-10
-
-          left-[6px] top-[5px]
-          min-[375px]:left-[8px] min-[375px]:top-[6px]
-          min-[425px]:left-[10px] min-[425px]:top-[8px]
-          min-[768px]:left-6 min-[768px]:top-5
-          min-[1024px]:left-10 min-[1024px]:top-8
-          min-[1440px]:left-12 min-[1440px]:top-10
-        "
+        className={`
+          pointer-events-none absolute z-20
+          left-1/2 top-[2%]
+          -translate-x-1/2
+          transition-all duration-1000 ease-out
+          motion-reduce:transition-none
+          ${
+            showText
+              ? "translate-y-0 opacity-100 scale-100"
+              : "-translate-y-3 opacity-0 scale-90"
+          }
+        `}
       >
+        {/* <img
+          src="/images/mgs-logo.png"
+          alt="Maharishi Global School Logo"
+          className="
+            h-auto w-10
+            min-[375px]:w-12
+            min-[425px]:w-14
+            min-[768px]:w-20
+            min-[1024px]:w-24
+            min-[1440px]:w-28
+            object-contain
+          "
+        /> */}
+      </div>
 
+   
+      <div
+        className={`
+          pointer-events-none absolute z-10
+          right-[5%] top-[28%]
+          min-[375px]:right-[6%] min-[375px]:top-[28%]
+          min-[768px]:right-[8%] min-[768px]:top-[30%]
+          min-[1024px]:right-[9%] min-[1024px]:top-[30%]
+          min-[1440px]:right-[2%] min-[1440px]:top-[40%]
+        `}
+      >
         {/* MGS */}
         <p
           className={`
-            origin-left font-serif font-bold
-            leading-none
+            origin-right text-right
+            font-serif font-bold leading-none
             text-mgs-navy
             drop-shadow-[0_1px_3px_rgba(255,255,255,0.9)]
-
-            text-[9px] tracking-[0.08em]
-            min-[375px]:text-[10px] min-[375px]:tracking-[0.1em]
-            min-[425px]:text-xs
-            min-[768px]:text-[22px] min-[768px]:tracking-[0.12em]
+            text-[10px] tracking-[0.08em]
+            min-[375px]:text-xs
+            min-[425px]:text-sm
+            min-[768px]:text-2xl
             min-[1024px]:text-3xl
-            min-[1440px]:text-[40px] min-[1440px]:tracking-[0.14em]
-
+            min-[1440px]:text-[40px]
             transition-all duration-1000
             ease-[cubic-bezier(0.22,1,0.36,1)]
             motion-reduce:transition-none
-
             ${
               showText
                 ? "translate-y-0 scale-100 opacity-100 blur-0"
@@ -282,44 +306,33 @@ export function HeroSlider() {
         {/* Gold Underline */}
         <div
           className={`
-            hidden min-[425px]:block
-            mt-1 h-[2px] origin-left rounded-full
-            bg-mgs-gold
-
-            min-[425px]:w-[30px]
-            min-[768px]:mt-1.5 min-[768px]:w-10
-            min-[1024px]:mt-2 min-[1024px]:h-[3px] min-[1024px]:w-12
+            ml-auto mt-1 h-[2px] w-7
+            rounded-full bg-mgs-gold
+            min-[768px]:mt-2 min-[768px]:w-10
+            min-[1024px]:w-12
             min-[1440px]:w-[55px]
-
-            transition-transform duration-700
-            delay-200 ease-out
-            motion-reduce:transition-none
-
+            transition-transform duration-700 delay-200
+            ease-out motion-reduce:transition-none
             ${showText ? "scale-x-100" : "scale-x-0"}
           `}
         />
 
-        {/* PMR CAMPUS */}
+        {/* PMR Campus */}
         <p
           className={`
-            mt-0.5
+            mt-1 text-right
             font-sans font-extrabold uppercase
-            leading-tight
-            text-mgs-crimson
+            leading-tight text-mgs-crimson
             drop-shadow-[0_1px_3px_rgba(255,255,255,0.9)]
-
             text-[6px] tracking-[0.1em]
-            min-[375px]:text-[7px] min-[375px]:tracking-[0.12em]
-            min-[425px]:mt-1 min-[425px]:text-[8px]
-            min-[768px]:mt-1.5 min-[768px]:text-[11px] min-[768px]:tracking-[0.16em]
-            min-[1024px]:mt-2 min-[1024px]:text-sm min-[1024px]:tracking-[0.2em]
-            min-[1440px]:text-base min-[1440px]:tracking-[0.22em]
-
-            transition-all duration-1000
-            delay-300
+            min-[375px]:text-[7px]
+            min-[425px]:text-[8px]
+            min-[768px]:text-[11px] min-[768px]:tracking-[0.16em]
+            min-[1024px]:text-sm min-[1024px]:tracking-[0.2em]
+            min-[1440px]:text-base
+            transition-all duration-1000 delay-300
             ease-[cubic-bezier(0.22,1,0.36,1)]
             motion-reduce:transition-none
-
             ${
               showText
                 ? "translate-x-0 translate-y-0 opacity-100 blur-0"
@@ -329,7 +342,6 @@ export function HeroSlider() {
         >
           PMR CAMPUS
         </p>
-
       </div>
     </section>
   );

@@ -1,6 +1,6 @@
 // "use client";
 
-// import { createCardFlow, useGSAPScope, gsap } from "../lib/motion";
+// import { createCardFlow, useGSAPScope, gsap } from "@/lib/motion";
 
 // export function ValueHighlights() {
 //   const containerRef = useGSAPScope<HTMLElement>((ctx, isReduced) => {
@@ -150,7 +150,7 @@
 
 "use client";
 
-import { useGSAPScope, gsap } from "../lib/motion";
+import { useGSAPScope, gsap } from "@/lib/motion";
 
 /* Brand colour for this section: #9a1827 (deep maroon) */
 

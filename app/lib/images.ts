@@ -1,11 +1,9 @@
+
 /**
  * Centralized Homepage Image Registry
- * 
- * To replace any image manually:
- * 1. Overwrite the corresponding file in `public/images/home/`, OR
- * 2. Update the path in this file to point to your new image.
- * 
- * NO GSAP OR ANIMATION CODE NEEDS TO BE TOUCHED TO CHANGE IMAGES!
+ *
+ * Replace images inside public/images/home/
+ * Life at MGS includes all 16 brochure activities.
  */
 
 export interface HomepageImageMetadata {
@@ -19,7 +17,6 @@ export interface HomepageImageMetadata {
 }
 
 export const homepageImages = {
-  // Hero Section - Full width background
   hero: {
     src: "/images/home/hero.jpg",
     alt: "Maharishi Global School PMR Campus - Full Width Hero",
@@ -30,7 +27,6 @@ export const homepageImages = {
     notes: "School entrance arch on right, smiling students with books, Maharishi in sky",
   },
 
-  // Discover Section - Students in courtyard
   discover: {
     src: "/images/home/discover.webp",
     alt: "Students running joyfully through campus colonnade",
@@ -38,10 +34,9 @@ export const homepageImages = {
     recommendedHeight: 1200,
     aspectRatio: "4:5 (portrait/editorial)",
     section: "Discover a World of Possibilities",
-    notes: "Action shot of students in uniforms in campus courtyard",
+    notes: "Action shot of students in official MGS green uniforms",
   },
 
-  // Community Section - Library reader
   community: {
     src: "/images/home/community.jpg",
     alt: "Young student engaged in reading in the school library",
@@ -52,7 +47,6 @@ export const homepageImages = {
     notes: "Warm, focused portrait of student with open book in library",
   },
 
-  // Campus Dark Section - Architectural facade
   campusDark: {
     src: "/images/home/campus.jpg",
     alt: "Maharishi Global School Campus Architecture & Grounds",
@@ -63,10 +57,10 @@ export const homepageImages = {
     notes: "Modern school building facade with green trees against dusky sky",
   },
 
-  // Life at MGS Card 1 - Library & Reading Culture
+  // Existing Life at MGS images preserved
   lifeLibrary: {
     src: "/images/home/card-library.jpg",
-    alt: "Students learning and reading in the Maharishi Global School library",
+    alt: "Students learning and reading in the MGS library",
     recommendedWidth: 1200,
     recommendedHeight: 900,
     aspectRatio: "4:3 (landscape card)",
@@ -74,10 +68,9 @@ export const homepageImages = {
     notes: "Library research and reading scene",
   },
 
-  // Life at MGS Card 2 - Practical Learning
   lifePractical: {
     src: "/images/home/card-practical.jpg",
-    alt: "Students collaborating in the Maharishi Global School STEM lab",
+    alt: "Students collaborating in the MGS STEM lab",
     recommendedWidth: 1200,
     recommendedHeight: 900,
     aspectRatio: "4:3 (landscape card)",
@@ -85,39 +78,39 @@ export const homepageImages = {
     notes: "Students designing, coding, and building in STEM lab",
   },
 
-  // Life at MGS Card 3 - Sports Activities
   lifeSports: {
     src: "/images/home/card-sports.jpg",
-    alt: "Maharishi Global School sports facilities and student athletes",
+    alt: "MGS sports facilities and student athletes",
     recommendedWidth: 1200,
     recommendedHeight: 900,
     aspectRatio: "4:3 (landscape card)",
     section: "Life at MGS (Card 3)",
-    notes: "Cricket stadium and indoor multi-sport activity",
+    notes: "Sports activities",
   },
 
-  // Life at MGS secondary cards — used by the scroll-revealed collage.
   lifeMusic: {
     src: "/images/home/card-music.jpg",
-    alt: "Students performing music together at Maharishi Global School",
+    alt: "Students performing music together at MGS",
     recommendedWidth: 1200,
     recommendedHeight: 900,
     aspectRatio: "4:3 (landscape card)",
     section: "Life at MGS (Card 4)",
     notes: "Student music ensemble",
   },
+
   lifeDesign: {
     src: "/images/home/card-design.jpg",
-    alt: "Students collaborating in a Maharishi Global School design lab",
+    alt: "Students collaborating in an MGS design lab",
     recommendedWidth: 1200,
     recommendedHeight: 900,
     aspectRatio: "4:3 (landscape card)",
     section: "Life at MGS (Card 5)",
     notes: "Collaborative design and innovation session",
   },
+
   lifeLeadership: {
     src: "/images/home/card-leadership.jpg",
-    alt: "Students presenting and collaborating at Maharishi Global School",
+    alt: "Students presenting and collaborating at MGS",
     recommendedWidth: 1200,
     recommendedHeight: 900,
     aspectRatio: "4:3 (landscape card)",
@@ -125,7 +118,90 @@ export const homepageImages = {
     notes: "Student leadership and global learning discussion",
   },
 
-  // Final CTA Admissions Banner
+  // All 16 Life at MGS brochure activities
+  lifeActivities: [
+    {
+      title: "Learning Spaces",
+      image: "/images/home/life/activity-01.jpg",
+      alt: "MGS students learning in dynamic classrooms in green uniforms",
+    },
+    {
+      title: "TechSpark Studio",
+      image: "/images/home/life/activity-02.jpg",
+      alt: "MGS students exploring technology in green uniforms",
+    },
+    {
+      title: "Reading Realm",
+      image: "/images/home/life/activity-03.jpg",
+      alt: "MGS students reading in the library in green uniforms",
+    },
+    {
+      title: "Story Nook",
+      image: "/images/home/life/activity-04.jpg",
+      alt: "MGS students enjoying storytelling in green uniforms",
+    },
+    {
+      title: "Language Hub",
+      image: "/images/home/life/activity-05.jpg",
+      alt: "MGS students participating in language learning in green uniforms",
+    },
+    {
+      title: "Reader's Stage",
+      image: "/images/home/life/activity-06.jpg",
+      alt: "MGS students performing on stage in green uniforms",
+    },
+    {
+      title: "Maker's Den",
+      image: "/images/home/life/activity-07.jpg",
+      alt: "MGS students building creative projects in green uniforms",
+    },
+    {
+      title: "Design Hive",
+      image: "/images/home/life/activity-08.jpg",
+      alt: "MGS students collaborating on design projects in green uniforms",
+    },
+    {
+      title: "Innovation Forge",
+      image: "/images/home/life/activity-09.jpg",
+      alt: "MGS students exploring STEM and robotics in green uniforms",
+    },
+    {
+      title: "Voices of Change",
+      image: "/images/home/life/activity-10.jpg",
+      alt: "MGS students presenting ideas in green uniforms",
+    },
+    {
+      title: "Global Desk",
+      image: "/images/home/life/activity-11.jpg",
+      alt: "MGS students participating in global learning in green uniforms",
+    },
+    {
+      title: "Startup Studio",
+      image: "/images/home/life/activity-12.jpg",
+      alt: "MGS students exploring entrepreneurship in green uniforms",
+    },
+    {
+      title: "The Sketch Spot",
+      image: "/images/home/life/activity-13.jpg",
+      alt: "MGS students creating artwork in green uniforms",
+    },
+    {
+      title: "Melody Makers",
+      image: "/images/home/life/activity-14.jpg",
+      alt: "MGS students performing music in green uniforms",
+    },
+    {
+      title: "Choreography Zone",
+      image: "/images/home/life/activity-15.jpg",
+      alt: "MGS students participating in dance activities",
+    },
+    {
+      title: "Champion's Court",
+      image: "/images/home/life/activity-16.jpg",
+      alt: "MGS students participating in sports activities",
+    },
+  ],
+
   admissionsBanner: {
     src: "/images/home/admissions.png",
     alt: "Maharishi Global School Modern Architecture",
@@ -136,7 +212,6 @@ export const homepageImages = {
     notes: "Lush green trees and modern academic building entrance",
   },
 
-  // Header / Footer Logo
   logo: {
     src: "/images/home/logo.png",
     alt: "Maharishi Global School Tree Logo Emblem",

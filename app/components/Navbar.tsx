@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { useGSAPScope } from "../lib/motion";
-import { homepageImages } from "../lib/images";
+import { useGSAPScope } from "@/lib/motion";
+import { homepageImages } from "@/app/lib/images";
 
 /* ---------- LOGO ---------- */
 function Brand({ scrolled }: { scrolled: boolean }) {
@@ -61,9 +61,9 @@ const navLinks: NavItem[] = [
     href: "/",
     match: "/",
     children: [
-      { label: "Brief about MGS", href: "/#brief-about-mgs" },
-      { label: "Location Map", href: "/#location-map" },
-      { label: "Why MGS", href: "/#why-mgs" },
+      { label: "Brief about MGS", href: "/home/brief-about-mgs" },
+      { label: "Location Map", href: "/home/location-map" },
+      { label: "Why MGS", href: "/home/why-mgs" },
     ],
   },
   {
@@ -74,45 +74,57 @@ const navLinks: NavItem[] = [
       { label: "Evolving Campus", href: "/about-us/evolving-campus" },
       { label: "Vision & Mission", href: "/about-us/vision-mission" },
       { label: "Leadership", href: "/about-us/leadership" },
-      { label: "Faculty", href: "/about-us/faculty" },
+      // { label: "Faculty", href: "/about-us/faculty" },
       { label: "Infrastructure", href: "/about-us/infrastructure" },
-      { label: "Awards & Honours", href: "/about-us/awards-honours" },
+      // { label: "Awards & Honours", href: "/about-us/awards-honours" },
       { label: "Testimonials", href: "/about-us/testimonials" },
     ],
   },
-  {
-    label: "Programmes",
-    href: "/programmes",
-    match: "/programmes",
-    children: [
-      {
-        label: "IB Curriculum",
-        href: "/programmes/ib",
-        children: [
-          {
-            label: "The Primary Years Programme (PYP)",
-            href: "/programmes/ib/pyp",
-          },
-          {
-            label: "The Middle Years Programme (MYP)",
-            href: "/programmes/ib/myp",
-          },
-          { label: "The Diploma Programme (DP)", href: "/programmes/ib/dp" },
-          {
-            label: "The Career-related Programme (IBCP)",
-            href: "/programmes/ib/ibcp",
-          },
-        ],
-      },
-      { label: "Cambridge", href: "/programmes/cambridge" },
-      { label: "CBSE", href: "/programmes/cbse" },
-      {
-        label: "Student Support Services",
-        href: "/programmes/student-support-services",
-      },
-      { label: "Library", href: "/programmes/library" },
-    ],
-  },
+ 
+{
+  label: "Programmes",
+  href: "/programmes",
+  match: "/programmes",
+  children: [
+    {
+      label: "IB Curriculum",
+      href: "/programmes/ib",
+    },
+    {
+      label: "The Primary Years Programme (PYP)",
+      href: "/programmes/ib/pyp",
+    },
+    {
+      label: "The Middle Years Programme (MYP)",
+      href: "/programmes/ib/myp",
+    },
+    {
+      label: "The Diploma Programme (DP)",
+      href: "/programmes/ib/dp",
+    },
+    {
+      label: "The Career-related Programme (IBCP)",
+      href: "/programmes/ib/ibcp",
+    },
+    {
+      label: "Cambridge",
+      href: "/programmes/cambridge",
+    },
+    {
+      label: "CBSE",
+      href: "/programmes/cbse",
+    },
+    {
+      label: "Student Support Services",
+      href: "/programmes/student-support-services",
+    },
+    {
+      label: "Library",
+      href: "/programmes/library",
+    },
+  ],
+},
+
   {
     label: "Admissions",
     href: "/admissions",
@@ -166,37 +178,42 @@ const navLinks: NavItem[] = [
       },
     ],
   },
-  {
-    label: "University career counselling",
-    href: "/university-career-counselling",
-    match: "/university-career-counselling",
-    children: [
-      {
-        label: "Counselling Overview",
-        href: "/university-career-counselling/overview",
-      },
-      {
-        label: "Meet the Counsellors",
-        href: "/university-career-counselling/counsellors",
-      },
-      {
-        label: "University Admissions Support",
-        href: "/university-career-counselling/admissions-support",
-      },
-      {
-        label: "Career Assessments",
-        href: "/university-career-counselling/career-assessments",
-      },
-      {
-        label: "Higher Education Pathways",
-        href: "/university-career-counselling/pathways",
-      },
-      {
-        label: "Alumni Network",
-        href: "/university-career-counselling/alumni",
-      },
-    ],
-  },
+ 
+{
+  label: "University & Career Counselling",
+  href: "/university-career-counselling",
+  match: "/university-career-counselling",
+  children: [
+    {
+      label: "Career Exploration",
+      href: "/university-career-counselling/career-exploration",
+    },
+    {
+      label: "University & Course Guidance",
+      href: "/university-career-counselling/university-course-guidance",
+    },
+    {
+      label: "Pathway Planning",
+      href: "/university-career-counselling/pathway-planning",
+    },
+    {
+      label: "Application & Personal Statement Support",
+      href: "/university-career-counselling/application-support",
+    },
+    {
+      label: "Entrance Tests, Scholarships & Financial Planning",
+      href: "/university-career-counselling/entrance-tests-scholarships",
+    },
+    {
+      label: "Parent and Learner Guidance Sessions",
+      href: "/university-career-counselling/guidance-sessions",
+    },
+  ],
+},
+
+
+
+
   {
     label: "Events & Gallery",
     href: "/events-gallery",
